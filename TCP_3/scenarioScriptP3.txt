@@ -1,0 +1,5 @@
+wait 6000
+connectTCP FILLER_PREVIOUS_PEER 4445
+wait 9000
+lsMessages
+exit

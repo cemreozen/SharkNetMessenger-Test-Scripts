@@ -1,0 +1,6 @@
+wait 2000
+connectHub 141.45.154.137 4545
+sendMessage 2_200KB.txt sn/file
+wait 10000
+lsMessages
+exit

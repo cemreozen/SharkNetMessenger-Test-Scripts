@@ -1,0 +1,7 @@
+sendMessage ipAddress_FILLER_PEERNAME.txt sn/file
+wait 1000
+connectTCP 141.45.154.137 4545
+wait 500
+lsMessages
+wait 5000
+exit

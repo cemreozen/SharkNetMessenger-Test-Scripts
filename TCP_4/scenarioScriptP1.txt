@@ -1,0 +1,5 @@
+wait 1000
+openTCP 4444
+wait 20000
+lsMessages
+exit

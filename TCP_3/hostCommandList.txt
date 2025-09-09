@@ -1,0 +1,8 @@
+sendMessage runScenario1.txt sn/file
+sendMessage runScenario2.txt sn/file
+sendMessage runScenario3.txt sn/file
+openTCP 9999
+wait 18000
+lsMessages
+wait 90000
+exit

@@ -1,0 +1,6 @@
+wait 500
+sendMessage snm_P2.txt sn/file
+sendMessage asapLogsP2.txt sn/file
+connectHub 141.45.154.137 4545
+wait 1000
+exit

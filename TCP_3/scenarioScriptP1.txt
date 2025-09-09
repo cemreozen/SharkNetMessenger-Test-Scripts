@@ -1,0 +1,5 @@
+sendMessage 1_200KB.txt sn/file
+openTCP 4444
+wait 9000
+lsMessages
+exit

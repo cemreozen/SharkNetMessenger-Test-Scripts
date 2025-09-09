@@ -1,0 +1,4 @@
+wait 9000
+connectHub 141.45.154.137 4545
+lsMessages
+exit

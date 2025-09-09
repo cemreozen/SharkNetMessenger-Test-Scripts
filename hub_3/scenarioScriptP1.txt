@@ -1,0 +1,7 @@
+wait 5000
+sendMessage 200KB.txt
+connectHub 141.45.154.137 4545
+openTCP 4444
+wait 6000
+lsMessages
+exit

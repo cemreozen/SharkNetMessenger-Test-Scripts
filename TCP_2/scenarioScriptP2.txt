@@ -1,0 +1,6 @@
+sendMessage 2_200KB.txt sn/file
+wait 3000
+connectTCP FILLER_PREVIOUS_PEER 4444
+wait 3000
+lsMessages
+exit

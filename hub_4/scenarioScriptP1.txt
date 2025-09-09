@@ -1,0 +1,7 @@
+wait 5000
+startHub 4545
+connectHub localhost 4545
+sendMessage 1_200KB.txt sn/file
+wait 5000
+lsMessages
+exit

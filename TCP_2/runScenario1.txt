@@ -1,0 +1,6 @@
+wait 500
+sendMessage snm_P1.txt sn/file
+sendMessage asapLogsP1.txt sn/file
+connectTCP 141.45.154.137 9999
+wait 1000
+exit

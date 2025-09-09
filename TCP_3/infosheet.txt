@@ -1,0 +1,5 @@
+host IP address : 141.45.154.137
+scenario index :  0
+peer count : 3
+File size : 200 KB
+File name : 200KB.txt

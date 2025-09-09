@@ -1,0 +1,5 @@
+wait 1000
+connectTCP 141.54.145.137 4445
+wait 7000
+lsMessages
+exit
